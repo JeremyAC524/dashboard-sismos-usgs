@@ -15,3 +15,6 @@ Aplicación web interactiva desarrollada con **Streamlit** para explorar y anali
 1. Instala las dependencias:
    ```bash
    pip install -r requirements.txt
+
+## enlace de Streamlit Cloud
+## https://dashboard-sismos-usgs-jfi6dv2tzb3erubpetyxaa.streamlit.app/ 
